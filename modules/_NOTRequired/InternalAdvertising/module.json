@@ -1,0 +1,24 @@
+{
+    "alias": "internal_advertising",
+    "version": "1.0",
+    "description": "",
+    "keywords": [],
+    "alwayson":true,
+    "active": 1,
+    "order": 0,
+    "nameSpace": "Modules\\InternalAdvertising",
+    "hasDashboardInfo": true,
+    "providers": [
+        "Modules\\InternalAdvertising\\Providers\\Main"
+    ],
+    "adminmenus":[
+        {
+            "name":"Internal advertising",
+            "icon":"ni ni-tag text-red",
+            "route":"internal_advertising.index"
+        }
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

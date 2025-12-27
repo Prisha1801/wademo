@@ -1,0 +1,32 @@
+{
+    "alias": "referrals",
+    "version": "1.0",
+    "description": "",
+    "keywords": [],
+    "alwayson":true,
+    "active": 1,
+    "order": 0,
+    "nameSpace": "Modules\\Referrals",
+    "hasDashboardInfo": true,
+    "providers": [
+        "Modules\\Referrals\\Providers\\Main",
+        "Modules\\Referrals\\Providers\\Event"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": [],
+    "adminmenus":[
+        {
+            "name":"Referrals",
+            "icon":"ni ni-pin-3 text-blue",
+            "route":"referrals_account_type.index"
+        }
+    ],
+    "ownermenus":[
+        {
+            "name":"Referrals",
+            "icon":"ni ni-pin-3 text-blue",
+            "route":"referrals.index"
+        }
+    ]
+}
